@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Security and private keys
+*.key
+.env
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# Editor and generated files
+.vscode/
+.github/modernize/
+
+# Temporary files
+~$*
+*.tmp
+
+# Old project report
+SecureChat_Final_Project_Report.docx
+
+screenshots/SecureChat_TLS_Capture.pcapng
